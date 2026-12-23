@@ -7,6 +7,12 @@
   <version>1.0-SNAPSHOT</version>
   <name>AttendanceServer Maven Webapp</name>
   <url>http://maven.apache.org</url>
+  <licenses>
+    <license>
+      <name>MIT + NO CLAUDE License (MITNC-1.0)</name>
+      <url>https://github.com/LongMarch3174/AttendanceServer/blob/master/LICENSE</url>
+    </license>
+  </licenses>
   <dependencies>
     <dependency>
       <groupId>junit</groupId>
